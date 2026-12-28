@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The build replaces "local" with the commit Netlify deployed. Do not remove this tag. -->
+    <meta name="flowdex-commit" content="local" />
+    <title>Request a feature</title>
+    <link rel="stylesheet" href="/tokens.css" />
+    <link rel="stylesheet" href="/components/index.css" />
+    <script type="module" src="/intake/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the request form</a>
+
+    <header class="site-header">
+      <div class="page site-header__inner">
+        <p class="site-header__title">Feature requests</p>
+        <span class="badge">Prototype</span>
+      </div>
+    </header>
+
+    <main id="main" class="page site-main stack stack--loose" tabindex="-1">
+      <div class="stack">
+        <h1>Request a feature</h1>
+        <p class="lede">
+          Tell the product team what you need. You can check your request before you send it.
+        </p>
+        <ol class="steps" aria-label="Progress">
+          <li aria-current="step">Describe</li>
+          <li>Review</li>
+          <li>Done</li>
+        </ol>
+      </div>
+
+      <!-- State 1 of 4: input. Works in the starter. -->
+      <section id="step-input" class="card stack" aria-labelledby="step-input-title">
+        <h2 id="step-input-title">Describe the request</h2>
+
+        <form id="intake-form" class="stack" novalidate>
+          <div class="field">
+            <label class="field__label" for="title">Title</label>
+            <p class="field__hint" id="title-hint">
+              A short summary, like "Export reports as CSV".
+            </p>
+            <input
+              class="field__control"
+              id="title"
+              name="title"
+              type="text"
+              autocomplete="off"
+              aria-describedby="title-hint"
+            />
+            <p class="field__error" id="title-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="details">
+              What problem does it solve? <span class="field__optional">(optional)</span>
+            </label>
+            <textarea
+              class="field__control"
+              id="details"
+              name="details"
+              rows="4"
+              aria-describedby="details-hint"
+            ></textarea>
+            <p class="field__hint" id="details-hint">Describe the task you are trying to finish.</p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="area">Product area</label>
+            <select class="field__control" id="area" name="area">
+              <option value="">Choose an area</option>
+              <option value="billing">Billing</option>
+              <option value="onboarding">Onboarding</option>
+              <option value="reports">Reports</option>
+              <option value="settings">Settings</option>
+            </select>
+            <p class="field__error" id="area-error" hidden></p>
+          </div>
+
+          <fieldset class="choice-group" id="impact">
+            <legend class="choice-group__legend">Who does this affect?</legend>
+            <label class="choice"><input type="radio" name="impact" value="me" /> Just me</label>
+            <label class="choice"><input type="radio" name="impact" value="team" /> My team</label>
+            <label class="choice"
+              ><input type="radio" name="impact" value="customers" /> Many customers</label
+            >
+            <p class="field__error" id="impact-error" hidden></p>
+          </fieldset>
+
+          <p class="muted">
+            This is a prototype. Requests are saved only in this browser, so do not enter personal
+            or customer data.
+          </p>
+
+          <div class="cluster">
+            <button class="button button--primary" type="submit">Review request</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- State 2 of 4: review. TODO: show the answers in a .summary with Edit and Send buttons. -->
+      <section id="step-review" class="card stack" aria-labelledby="step-review-title" hidden>
+        <h2 id="step-review-title">Review your request</h2>
+      </section>
+
+      <!-- State 3 of 4: confirmation. TODO: confirm the request was saved and offer a new one. -->
+      <section
+        id="step-confirmation"
+        class="card stack"
+        aria-labelledby="step-confirmation-title"
+        hidden
+      >
+        <h2 id="step-confirmation-title">Request saved</h2>
+      </section>
+
+      <!-- State 4 of 4: request list. TODO: list saved requests from store.js, newest first. -->
+      <section id="requests" class="stack" aria-labelledby="requests-title">
+        <h2 id="requests-title">Your requests</h2>
+        <p class="request-list__empty">No requests yet.</p>
+        <ul class="request-list" hidden></ul>
+      </section>
+
+      <div id="flow-status" role="status"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page">
+        <p>Build <code id="build-ref">local</code></p>
+      </div>
+    </footer>
+  </body>
+</html>

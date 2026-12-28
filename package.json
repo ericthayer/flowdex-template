@@ -1,0 +1,19 @@
+{
+  "name": "feature-request-intake",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Feature-request intake prototype, built in the Flowdex course Build with Codex.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "check": "node scripts/check-tokens.mjs && node --test scripts/check-tokens.test.mjs",
+    "test": "npm run check && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}

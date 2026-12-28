@@ -1,0 +1,23 @@
+/* Alert: .alert with --info, --success or --error. Put role="status" on its live container. */
+
+.alert {
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: var(--focus-ring-width) solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-surface);
+  max-width: var(--measure);
+}
+
+.alert--success {
+  border-color: var(--color-success);
+  background: var(--color-success-surface);
+}
+
+.alert--error {
+  border-color: var(--color-danger);
+  background: var(--color-danger-surface);
+}
+
+.alert__title {
+  font-weight: var(--weight-bold);
+}
