@@ -1,0 +1,15 @@
+/* Card: a raised surface that holds one step of a flow. */
+
+.card {
+  padding: var(--space-5);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+@container page (min-width: 40rem) {
+  .card {
+    padding: var(--space-6);
+  }
+}

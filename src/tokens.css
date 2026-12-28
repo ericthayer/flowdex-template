@@ -1,0 +1,89 @@
+/*
+ * Design tokens for the feature-request intake prototype.
+ *
+ * This is the only file that may define colors, sizes, spacing, type, radii, shadows or motion.
+ * Components in /components and pages read these values with var(--token-name).
+ * `npm run check` fails if a design value appears anywhere else.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Color: surfaces */
+  --color-canvas: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-surface-sunken: #eceff3;
+
+  /* Color: text */
+  --color-text: #18212d;
+  --color-text-muted: #4b5666;
+  --color-text-inverse: #ffffff;
+
+  /* Color: borders. Use the strong border for form controls (3:1 against the surface). */
+  --color-border: #d3d9e0;
+  --color-border-strong: #6f7b8a;
+
+  /* Color: accent and state */
+  --color-accent: #3445c9;
+  --color-accent-hover: #2735a3;
+  --color-accent-surface: #e9ecfb;
+  --color-focus: #3445c9;
+  --color-danger: #b3261e;
+  --color-danger-surface: #fcebe9;
+  --color-success: #17734a;
+  --color-success-surface: #e5f4ec;
+
+  /* Type */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --weight-regular: 400;
+  --weight-medium: 550;
+  --weight-bold: 680;
+
+  /* Space (4 px steps) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3rem;
+
+  /* Size */
+  --size-control: 2.75rem;
+  --size-choice: 1.25rem;
+  --size-step: 1.75rem;
+  --size-swatch: 3rem;
+  --size-swatch-column: 14rem;
+  --measure: 40rem;
+  --page-max: 52rem;
+
+  /* Shape */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --border-width-strong: 2px;
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.06), 0 1px 3px rgb(16 24 40 / 0.1);
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+  }
+}

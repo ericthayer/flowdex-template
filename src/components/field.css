@@ -1,0 +1,97 @@
+/*
+ * Field: a labeled control with an optional hint and an error.
+ *
+ * <div class="field">
+ *   <label class="field__label" for="title">Title</label>
+ *   <p class="field__hint" id="title-hint">…</p>
+ *   <input class="field__control" id="title" aria-describedby="title-hint">
+ *   <p class="field__error" id="title-error" hidden>…</p>
+ * </div>
+ *
+ * When the value is invalid, set aria-invalid="true" on the control, add the error's id to its
+ * aria-describedby, and show the error. Choice groups use <fieldset class="choice-group">.
+ */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: var(--measure);
+}
+
+.field__label,
+.choice-group__legend {
+  font-weight: var(--weight-medium);
+}
+
+.field__optional {
+  color: var(--color-text-muted);
+  font-weight: var(--weight-regular);
+}
+
+.field__hint {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.field__control {
+  width: 100%;
+  min-height: var(--size-control);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+textarea.field__control {
+  min-height: calc(var(--size-control) * 2.5);
+  resize: vertical;
+}
+
+.field__control:disabled {
+  border-color: var(--color-border);
+  background: var(--color-surface-sunken);
+  color: var(--color-text-muted);
+}
+
+.field__control[aria-invalid='true'] {
+  border-color: var(--color-danger);
+  border-width: var(--border-width-strong);
+}
+
+.field__error {
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+
+.choice-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  max-width: var(--measure);
+}
+
+.choice-group__legend {
+  margin-block-end: var(--space-1);
+  padding: 0;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+}
+
+.choice input {
+  width: var(--size-choice);
+  height: var(--size-choice);
+  margin: 0;
+  accent-color: var(--color-accent);
+}

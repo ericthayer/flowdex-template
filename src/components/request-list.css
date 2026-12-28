@@ -1,0 +1,42 @@
+/*
+ * Request list: saved requests, newest first, with an empty state.
+ *
+ * <p class="request-list__empty">No requests yet.</p>
+ * <ul class="request-list"><li class="request-list__item">…</li></ul>
+ */
+
+.request-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.request-list__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.request-list__title {
+  font-weight: var(--weight-medium);
+}
+
+.request-list__meta {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.request-list__empty {
+  padding: var(--space-4);
+  border: var(--border-width) dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  text-align: center;
+}

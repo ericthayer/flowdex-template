@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="flowdex-commit" content="local" />
+    <title>Design baseline</title>
+    <link rel="stylesheet" href="/tokens.css" />
+    <link rel="stylesheet" href="/components/index.css" />
+    <link rel="stylesheet" href="/baseline/baseline.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page site-header__inner">
+        <p class="site-header__title">Feature requests</p>
+        <span class="badge">Design baseline</span>
+      </div>
+    </header>
+
+    <main class="page site-main stack stack--loose">
+      <div class="stack">
+        <h1>Design baseline</h1>
+        <p class="lede">
+          Every token and component in this prototype. Take a screenshot before you change anything,
+          then compare it after each change. Nothing here should look different unless you meant it.
+        </p>
+        <p><a href="/">Back to the request form</a></p>
+      </div>
+
+      <section class="stack" aria-labelledby="colors-title" data-component="colors">
+        <h2 id="colors-title">Colors</h2>
+        <ul class="swatches">
+          <li><span class="swatch swatch--canvas"></span><code>--color-canvas</code></li>
+          <li><span class="swatch swatch--surface"></span><code>--color-surface</code></li>
+          <li>
+            <span class="swatch swatch--surface-sunken"></span><code>--color-surface-sunken</code>
+          </li>
+          <li><span class="swatch swatch--text"></span><code>--color-text</code></li>
+          <li><span class="swatch swatch--text-muted"></span><code>--color-text-muted</code></li>
+          <li><span class="swatch swatch--border"></span><code>--color-border</code></li>
+          <li>
+            <span class="swatch swatch--border-strong"></span><code>--color-border-strong</code>
+          </li>
+          <li><span class="swatch swatch--accent"></span><code>--color-accent</code></li>
+          <li>
+            <span class="swatch swatch--accent-hover"></span><code>--color-accent-hover</code>
+          </li>
+          <li>
+            <span class="swatch swatch--accent-surface"></span><code>--color-accent-surface</code>
+          </li>
+          <li><span class="swatch swatch--danger"></span><code>--color-danger</code></li>
+          <li>
+            <span class="swatch swatch--danger-surface"></span><code>--color-danger-surface</code>
+          </li>
+          <li><span class="swatch swatch--success"></span><code>--color-success</code></li>
+          <li>
+            <span class="swatch swatch--success-surface"></span><code>--color-success-surface</code>
+          </li>
+        </ul>
+      </section>
+
+      <section class="stack" aria-labelledby="type-title" data-component="type">
+        <h2 id="type-title">Type</h2>
+        <div class="card stack">
+          <p class="type-sample type-sample--2xl">Request a feature <code>--text-2xl</code></p>
+          <p class="type-sample type-sample--xl">Describe the request <code>--text-xl</code></p>
+          <p class="type-sample type-sample--lg">Review your request <code>--text-lg</code></p>
+          <p class="type-sample">Body text for answers and hints <code>--text-md</code></p>
+          <p class="type-sample type-sample--sm">Hints, meta and errors <code>--text-sm</code></p>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="space-title" data-component="space">
+        <h2 id="space-title">Space</h2>
+        <ul class="space-scale">
+          <li><span class="space-bar space-bar--1"></span><code>--space-1</code></li>
+          <li><span class="space-bar space-bar--2"></span><code>--space-2</code></li>
+          <li><span class="space-bar space-bar--3"></span><code>--space-3</code></li>
+          <li><span class="space-bar space-bar--4"></span><code>--space-4</code></li>
+          <li><span class="space-bar space-bar--5"></span><code>--space-5</code></li>
+          <li><span class="space-bar space-bar--6"></span><code>--space-6</code></li>
+          <li><span class="space-bar space-bar--7"></span><code>--space-7</code></li>
+          <li><span class="space-bar space-bar--8"></span><code>--space-8</code></li>
+        </ul>
+      </section>
+
+      <section class="stack" aria-labelledby="buttons-title" data-component="button">
+        <h2 id="buttons-title">Buttons</h2>
+        <div class="card cluster">
+          <button class="button button--primary" type="button">Primary</button>
+          <button class="button button--secondary" type="button">Secondary</button>
+          <button class="button button--primary" type="button" disabled>Disabled</button>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="fields-title" data-component="field">
+        <h2 id="fields-title">Fields</h2>
+        <div class="card stack">
+          <div class="field">
+            <label class="field__label" for="sample-default">Default</label>
+            <p class="field__hint" id="sample-default-hint">A hint sits under the label.</p>
+            <input
+              class="field__control"
+              id="sample-default"
+              type="text"
+              aria-describedby="sample-default-hint"
+            />
+          </div>
+          <div class="field">
+            <label class="field__label" for="sample-error">With an error</label>
+            <input
+              class="field__control"
+              id="sample-error"
+              type="text"
+              value="Hi"
+              aria-invalid="true"
+              aria-describedby="sample-error-message"
+            />
+            <p class="field__error" id="sample-error-message">An error says what to change.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="sample-disabled">Disabled</label>
+            <input
+              class="field__control"
+              id="sample-disabled"
+              type="text"
+              value="Read only"
+              disabled
+            />
+          </div>
+          <div class="field">
+            <label class="field__label" for="sample-select">Select</label>
+            <select class="field__control" id="sample-select">
+              <option>Choose an area</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="sample-textarea">
+              Text area <span class="field__optional">(optional)</span>
+            </label>
+            <textarea class="field__control" id="sample-textarea" rows="3"></textarea>
+          </div>
+          <fieldset class="choice-group">
+            <legend class="choice-group__legend">Choice group</legend>
+            <label class="choice"
+              ><input type="radio" name="sample-choice" checked /> Selected</label
+            >
+            <label class="choice"><input type="radio" name="sample-choice" /> Not selected</label>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="alerts-title" data-component="alert">
+        <h2 id="alerts-title">Alerts</h2>
+        <div class="stack">
+          <p class="alert">Information about the current step.</p>
+          <div class="alert alert--success">
+            <p class="alert__title">Request saved</p>
+            <p>Success confirms what happened.</p>
+          </div>
+          <p class="alert alert--error">An error says what went wrong and how to fix it.</p>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="steps-title" data-component="steps">
+        <h2 id="steps-title">Steps</h2>
+        <div class="card">
+          <ol class="steps" aria-label="Sample progress">
+            <li>Describe</li>
+            <li aria-current="step">Review</li>
+            <li>Done</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="summary-title" data-component="summary">
+        <h2 id="summary-title">Summary</h2>
+        <div class="card">
+          <dl class="summary">
+            <div class="summary__row">
+              <dt>Title</dt>
+              <dd>Export reports as CSV</dd>
+            </div>
+            <div class="summary__row">
+              <dt>Product area</dt>
+              <dd>Reports</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="stack" aria-labelledby="list-title" data-component="request-list">
+        <h2 id="list-title">Request list</h2>
+        <p class="request-list__empty">No requests yet.</p>
+        <ul class="request-list">
+          <li class="request-list__item">
+            <span class="request-list__title">Export reports as CSV</span>
+            <span class="request-list__meta">Reports · My team</span>
+          </li>
+          <li class="request-list__item">
+            <span class="request-list__title">Pay invoices by bank transfer</span>
+            <span class="request-list__meta">Billing · Many customers</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page">
+        <p>Baseline for the components in <code>src/components</code>.</p>
+      </div>
+    </footer>
+  </body>
+</html>
