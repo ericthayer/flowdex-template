@@ -1,5 +1,4 @@
-// Flowdex file: src/intake/validate.js
-// Base revision: b1-starter-1
+/* flowdex-transfer file=src/intake/validate.js rev=0c7257f3 (keep this line) */
 // @ts-check
 
 /**
