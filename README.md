@@ -1,5 +1,11 @@
 # Feature request intake
 
+> **Starting the Flowdex course [Build with Codex](https://flowdex.works/courses/build-with-codex)?**
+>
+> 1. Select **Use this template**, then **Create a new repository**. Work in your copy, not in this one.
+> 2. See the starting point: the [request form](https://flowdex-template.netlify.app) and the [design baseline](https://flowdex-template.netlify.app/baseline/).
+> 3. The four sections below are empty on purpose. Each one has a hidden prompt you can see when you edit this file. You fill them in, and delete this note, in the last mission.
+
 <!--
   Replace each prompt below in your own words before you share the link.
   Keep all four headings: someone picking up this project reads them in this order.
@@ -59,3 +65,7 @@ npm test           # the check, then the browser smoke test
 The first `npm test` may ask you to run `npx playwright install chromium`.
 
 Netlify builds with `npm run build` and publishes `dist/`. The build writes the deployed commit into each page's `flowdex-commit` meta tag and the page footer, so you can match a live URL to the change you reviewed.
+
+## License
+
+[MIT](LICENSE). You can use, change and share this project, including for paid work. Keep the `LICENSE` file with it.
